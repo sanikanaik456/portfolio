@@ -118,8 +118,9 @@ st.markdown("""
 <h3>🤖 DocuChat — RAG-Powered PDF Question Answering</h3>
 <p>Upload any PDF and ask questions in natural language. Answers are grounded in real document 
 content using a RAG pipeline, which reduces unsupported answers.</p>
-<p><b>Tech:</b> Python, Streamlit, Google Gemini API, PyPDF2</p>
+<p><b>Tech:</b> Python, Streamlit, Google Gemini API, PyPDF2, scikit-learn</p>
 <p><b>Key feature:</b> Grounding LLM outputs in retrieved context reduces unsupported answers</p>
+<p><b>Evaluation:</b> I compared keyword search, TF-IDF and embeddings (FAISS) on 13 questions about my dissertation. The app uses TF-IDF with 250-word chunks. Small sample; results and scripts are in the repository</p>
 </div>
 """, unsafe_allow_html=True)
 st.markdown("🔗 [View on GitHub](https://github.com/sanikanaik456/docuchat)")
