@@ -208,6 +208,24 @@ st.markdown("🔗 [View on GitHub](https://github.com/sanikanaik456/timeseries-a
 
 st.markdown("---")
 
+# Project - A/B test analysis
+st.markdown("""
+<div class="project-card">
+<h3>🧪 A/B Test Analysis: Cookie Cats Mobile Game</h3>
+<p>Does moving the first gate in a mobile game from level 30 to level 40 change how many players come back? 
+I analysed a public A/B test of 90,189 players, with confidence intervals, a rank test for the skewed game-rounds metric, 
+a bootstrap check, and an adjustment for testing three metrics.</p>
+<p><b>Tech:</b> Python, pandas, SciPy</p>
+<p><b>Result:</b> 7-day retention fell by 0.8 points under the level 40 gate (95% CI 0.3 to 1.3, p = 0.0016, 
+still significant after adjustment). 1-day retention and game rounds showed no clear difference</p>
+<p><b>Limits:</b> The two groups failed a 50/50 size check (p = 0.009), so the assignment should be checked before acting. 
+No revenue or long-term data</p>
+</div>
+""", unsafe_allow_html=True)
+st.markdown("🔗 [View on GitHub](https://github.com/sanikanaik456/ab-test-cookie-cats)")
+
+st.markdown("---")
+
 # Project 4 - Churn
 st.markdown("""
 <div class="project-card">
