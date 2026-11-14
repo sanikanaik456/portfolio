@@ -191,6 +191,23 @@ st.markdown("🔗 [View on GitHub](https://github.com/sanikanaik456/cv-analyzer-
 
 st.markdown("---")
 
+# Project - Time-series anomaly detection
+st.markdown("""
+<div class="project-card">
+<h3>⏱️ Anomaly Detection on Machine Temperature Data</h3>
+<p>Can an unsupervised method find failure periods in a machine's temperature readings better than a simple rule? 
+I checked 22,695 sensor readings (12 duplicate timestamps found and merged, no gaps) and compared a rolling z-score baseline 
+with an Isolation Forest, giving both the same number of alerts.</p>
+<p><b>Tech:</b> Python, pandas, scikit-learn, matplotlib</p>
+<p><b>Result:</b> The Isolation Forest hit all four labelled failure windows with 67% to 71% precision across five random seeds, 
+against 8% for the baseline</p>
+<p><b>Limits:</b> Four failures on one machine, so a small test. Data: Numenta Anomaly Benchmark</p>
+</div>
+""", unsafe_allow_html=True)
+st.markdown("🔗 [View on GitHub](https://github.com/sanikanaik456/timeseries-anomaly-detection)")
+
+st.markdown("---")
+
 # Project 4 - Churn
 st.markdown("""
 <div class="project-card">
