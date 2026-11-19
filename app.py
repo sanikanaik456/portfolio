@@ -101,6 +101,9 @@ building machine learning models, generative AI applications, and RAG pipelines.
 focused on Explainable Deep Learning for Credit Risk Prediction, reaching a test AUC of 0.856 on 
 150,000 financial records, and detecting and mitigating age bias.
 
+My recent projects on GitHub include an A/B test analysis, a SQL pipeline with automated tests, time-series anomaly detection 
+and a retrieval evaluation, each with its limits stated.
+
 I am passionate about applying AI and data science to solve real-world problems responsibly, 
 with a particular interest in explainable AI, agentic systems, and making data accessible to everyone.
 
@@ -226,6 +229,23 @@ st.markdown("🔗 [View on GitHub](https://github.com/sanikanaik456/ab-test-cook
 
 st.markdown("---")
 
+# Project - SQL data pipeline
+st.markdown("""
+<div class="project-card">
+<h3>🗄️ Rerunnable SQL Data Pipeline</h3>
+<p>A small pipeline that reads raw machine temperature readings, checks them for missing values, duplicates, gaps 
+and out-of-range values, merges the duplicates, loads clean tables and a quality log into SQLite, and reports 
+with SQL (joins, GROUP BY, HAVING and a window function).</p>
+<p><b>Tech:</b> Python, SQL (SQLite), pandas, pytest, GitHub Actions</p>
+<p><b>Result:</b> 22,695 readings, 12 duplicate timestamps merged, no gaps. Safe to rerun without duplicating rows, 
+with 6 automated tests that run on every push</p>
+<p><b>Limits:</b> One small dataset. SQLite is for learning, not a production warehouse, and there is no scheduler</p>
+</div>
+""", unsafe_allow_html=True)
+st.markdown("🔗 [View on GitHub](https://github.com/sanikanaik456/sensor-sql-pipeline)")
+
+st.markdown("---")
+
 # Project 4 - Churn
 st.markdown("""
 <div class="project-card">
@@ -262,19 +282,19 @@ col1, col2, col3 = st.columns(3)
 
 with col1:
     st.markdown("**Languages and Databases**")
-    skills1 = ["Python", "SQL", "MySQL", "PostgreSQL"]
+    skills1 = ["Python", "SQL", "pandas", "NumPy", "MySQL", "PostgreSQL"]
     for s in skills1:
         st.markdown(f'<span class="skill-badge">{s}</span>', unsafe_allow_html=True)
 
 with col2:
     st.markdown("**ML and AI**")
-    skills2 = ["Machine Learning", "Deep Learning", "GenAI", "RAG", "Agentic AI", "LLMs", "PyTorch", "scikit-learn", "SHAP", "NLP", "Prompt Engineering"]
+    skills2 = ["Machine Learning", "Deep Learning", "Statistics", "A/B Testing", "Anomaly Detection", "Time Series", "GenAI", "RAG", "LLMs", "PyTorch", "scikit-learn", "SHAP", "Prompt Engineering"]
     for s in skills2:
         st.markdown(f'<span class="skill-badge">{s}</span>', unsafe_allow_html=True)
 
 with col3:
     st.markdown("**Tools**")
-    skills3 = ["Streamlit", "Docker", "Git", "Power BI", "Tableau", "Jupyter", "Matplotlib", "Seaborn"]
+    skills3 = ["Git", "GitHub Actions", "pytest", "Docker", "FastAPI", "Streamlit", "Power BI", "Tableau (working knowledge)", "Linux (basic)", "Jupyter", "Matplotlib"]
     for s in skills3:
         st.markdown(f'<span class="skill-badge">{s}</span>', unsafe_allow_html=True)
 
