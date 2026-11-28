@@ -101,8 +101,8 @@ building machine learning models, generative AI applications, and RAG pipelines.
 focused on Explainable Deep Learning for Credit Risk Prediction, reaching a test AUC of 0.856 on 
 150,000 financial records, and detecting and mitigating age bias.
 
-My recent projects on GitHub include an A/B test analysis, a SQL pipeline with automated tests, time-series anomaly detection 
-and a retrieval evaluation, each with its limits stated.
+My recent projects on GitHub include an A/B test analysis, a SQL pipeline with automated tests, time-series anomaly detection, 
+a drift-monitoring demo and a retrieval evaluation, each with its limits stated.
 
 I am passionate about applying AI and data science to solve real-world problems responsibly, 
 with a particular interest in explainable AI, agentic systems, and making data accessible to everyone.
@@ -243,6 +243,23 @@ with 6 automated tests that run on every push</p>
 </div>
 """, unsafe_allow_html=True)
 st.markdown("🔗 [View on GitHub](https://github.com/sanikanaik456/sensor-sql-pipeline)")
+
+st.markdown("---")
+
+# Project - Drift monitoring demo
+st.markdown("""
+<div class="project-card">
+<h3>📡 Drift Monitoring Demo: Watching a Model After Deployment</h3>
+<p>A model that was good when trained can get worse as the world changes. I simulated two kinds of change and checked 
+two ways of noticing: input checks (PSI and a KS test) and performance checks (AUC).</p>
+<p><b>Tech:</b> Python, pandas, SciPy, scikit-learn, matplotlib, pytest</p>
+<p><b>Result:</b> When the inputs drifted, the input alarm rang from week 5 while accuracy stayed about 0.8. When the rule changed, 
+the input alarm stayed silent while AUC fell from 0.81 to 0.49. So both kinds of check are needed. 7 automated tests</p>
+<p><b>Limits:</b> All data is simulated, with one simple model over 8 weeks. The PSI thresholds are rules of thumb, 
+and real labels often arrive late. No real alerting or retraining pipeline</p>
+</div>
+""", unsafe_allow_html=True)
+st.markdown("🔗 [View on GitHub](https://github.com/sanikanaik456/drift-monitor)")
 
 st.markdown("---")
 
