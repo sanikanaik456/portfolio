@@ -107,7 +107,7 @@ a drift-monitoring demo and a retrieval evaluation, each with its limits stated.
 I am passionate about applying AI and data science to solve real-world problems responsibly, 
 with a particular interest in explainable AI, agentic systems, and making data accessible to everyone.
 
-✅ Graduate Route visa — full right to work in the UK for 2 years from December 2026, no sponsorship required.
+✅ Eligible for the UK Graduate Route visa once my degree is conferred in December 2026 (no employer sponsorship required).
 """)
 
 st.divider()
@@ -366,6 +366,6 @@ st.markdown("""
     <a href='https://linkedin.com/in/sanikanaik1308'>LinkedIn</a> | 
     <a href='https://github.com/sanikanaik456'>GitHub</a></p>
     <p>🌟 Open to Data Scientist, ML Engineer and AI roles in the UK, Singapore and Dubai.</p>
-    <p>✅ Graduate Route visa — no sponsorship required from December 2026</p>
+    <p>✅ Eligible for the UK Graduate Route visa (no employer sponsorship required)</p>
 </div>
 """, unsafe_allow_html=True)
